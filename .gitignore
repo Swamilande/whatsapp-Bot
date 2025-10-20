@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+data/logs/
+data/cache.json
+*.pyc
+*.pyo
+dist/
+build/
+coverage/

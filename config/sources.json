@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "name": "Internshala Mock",
+      "type": "html",
+      "url": "https://example.com/internshala-mock",
+      "selector": ".opportunity",
+      "fields": {
+        "title": ".title",
+        "link": ".link",
+        "description": ".desc",
+        "date": ".date"
+      }
+    },
+    {
+      "name": "Devpost Mock",
+      "type": "html",
+      "url": "https://example.com/devpost-mock",
+      "selector": ".project",
+      "fields": {
+        "title": ".project-title",
+        "link": ".project-link",
+        "description": ".project-desc",
+        "date": ".project-date"
+      }
+    },
+    {
+      "name": "Unstop Mock",
+      "type": "html",
+      "url": "https://example.com/unstop-mock",
+      "selector": ".event",
+      "fields": {
+        "title": ".event-title",
+        "link": ".event-link",
+        "description": ".event-desc",
+        "date": ".event-date"
+      }
+    }
+  ]
+}
